@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://violetta-cv.vercel.app"><img src="./assets/btn-site.svg" height="42" alt="Visit my website" /></a>&nbsp;
+  <a href="https://violetta-cv.onrender.com/"><img src="./assets/btn-site.svg" height="42" alt="Visit my website" /></a>&nbsp;
   <a href="mailto:violettanicolaou@gmail.com"><img src="./assets/btn-mail.svg" height="42" alt="Email me" /></a>&nbsp;
   <a href="https://t.me/Violet111"><img src="./assets/btn-tg.svg" height="42" alt="Telegram" /></a>
 </p>
