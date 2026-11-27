@@ -79,7 +79,6 @@
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="./assets/btn-code.svg" height="36" alt="Code" /></a>
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="https://img.shields.io/github/stars/ViolettaNcl/FleetManagement?style=for-the-badge&label=%E2%99%A5%20Like&color=ff5cc8&labelColor=1b1530" height="36" alt="Like" /></a>
       </p>
-      <p><sub><a href="https://github.com/ViolettaNcl/FleetManagement/blob/master/docs/engineering/README.md">Engineering documentation</a></sub></p>
     </td>
   </tr>
 </table>
