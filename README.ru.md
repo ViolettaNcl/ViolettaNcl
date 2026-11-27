@@ -69,12 +69,13 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="./assets/card-fleet.svg" width="100%" alt="FleetManagement" /></a>
-      <h3>FleetManagement</h3>
-      <sub>DESKTOP · .NET</sub>
-      <p>CarNinja — приложение с ролями для автопарка, водителей и рейсов, с UML-документацией и тестами.</p>
-      <code>C#</code> <code>WPF</code> <code>EF6</code> <code>SQL Server</code> <code>MSTest</code>
+      <a href="https://violettancl.github.io/FleetManagement/app/"><img src="./assets/card-fleet.svg" width="100%" alt="FleetManagement" /></a>
+      <h3>FleetManagement V6.3 Enterprise</h3>
+      <sub>FULL-STACK · PWA · ML</sub>
+      <p>Управление автопарком: 26 модулей, оптимизация маршрутов, диспетчеризация, ML-прогнозы ТО и ETA на синтетических данных, цифровой двойник и аналитика.</p>
+      <code>.NET 10</code> <code>Blazor WASM</code> <code>ASP.NET Core</code> <code>EF Core</code> <code>ML.NET</code>
       <p>
+        <a href="https://violettancl.github.io/FleetManagement/app/"><img src="./assets/btn-live-ru.svg" height="36" alt="Демо" /></a>
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="./assets/btn-code-ru.svg" height="36" alt="Код" /></a>
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="https://img.shields.io/github/stars/ViolettaNcl/FleetManagement?style=for-the-badge&label=%E2%99%A5%20%D0%9D%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%81%D1%8F&color=ff5cc8&labelColor=1b1530" height="36" alt="Like" /></a>
       </p>
