@@ -69,8 +69,8 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://violettancl.github.io/FleetManagement/app/"><img src="./assets/card-fleet.svg" width="100%" alt="FleetManagement" /></a>
-      <h3>FleetManagement V6.3 Enterprise</h3>
+      <a href="https://violettancl.github.io/FleetManagement/app/"><img src="./assets/card-fleet.svg" width="100%" alt="FleetManagement V6.3 Enterprise — Command Center" /></a>
+      <h3><img src="./assets/fleet-logo.webp" width="32" height="32" align="middle" alt="" /> FleetManagement V6.3 Enterprise</h3>
       <sub>FULL-STACK · PWA · ML</sub>
       <p>Fleet operations across 26 modules: route optimization, dispatch, synthetic maintenance and ETA predictions, digital twin simulation and analytics.</p>
       <code>.NET 10</code> <code>Blazor WASM</code> <code>ASP.NET Core</code> <code>EF Core</code> <code>ML.NET</code>
@@ -79,6 +79,7 @@
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="./assets/btn-code.svg" height="36" alt="Code" /></a>
         <a href="https://github.com/ViolettaNcl/FleetManagement"><img src="https://img.shields.io/github/stars/ViolettaNcl/FleetManagement?style=for-the-badge&label=%E2%99%A5%20Like&color=ff5cc8&labelColor=1b1530" height="36" alt="Like" /></a>
       </p>
+      <p><sub><a href="https://github.com/ViolettaNcl/FleetManagement/blob/master/docs/engineering/README.md">Engineering documentation</a></sub></p>
     </td>
   </tr>
 </table>
